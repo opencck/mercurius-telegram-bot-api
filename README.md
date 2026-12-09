@@ -3,7 +3,7 @@
 # mercurius-telegram-bot-api
 
 A local [Telegram Bot API server](https://github.com/tdlib/telegram-bot-api), built from the official sources at a
-pinned commit, with no third-party image. It is a module of [Mercurius](https://github.com/opencck/mercurius) and can be
+pinned commit, with no third-party image. It is a service of [Mercurius](https://github.com/opencck/mercurius) and can be
 used on its own. In `--local` mode a bot downloads and sends files up to 2000 MB (the cloud Bot API gives 20 MB).
 
 ## Settings

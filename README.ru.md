@@ -3,7 +3,7 @@
 # mercurius-telegram-bot-api
 
 Локальный [сервер Telegram Bot API](https://github.com/tdlib/telegram-bot-api), собранный из официальных исходников на
-закреплённом коммите, без сторонних образов. Модуль [Меркурия](https://github.com/opencck/mercurius), работает и сам по
+закреплённом коммите, без сторонних образов. Сервис [Меркурия](https://github.com/opencck/mercurius), работает и сам по
 себе. В режиме `--local` бот скачивает и отправляет файлы до 2000 МБ (облачный Bot API — до 20 МБ).
 
 ## Настройки

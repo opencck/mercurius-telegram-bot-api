@@ -4,7 +4,7 @@
 
 # mercurius-telegram-bot-api
 
-本地 [Telegram Bot API 服务器](https://github.com/tdlib/telegram-bot-api)，从官方源码在固定的提交上构建，不使用第三方镜像。它是 [Mercurius](https://github.com/opencck/mercurius) 的一个模块，也可以
+本地 [Telegram Bot API 服务器](https://github.com/tdlib/telegram-bot-api)，从官方源码在固定的提交上构建，不使用第三方镜像。它是 [Mercurius](https://github.com/opencck/mercurius) 的一个服务，也可以
 单独使用。在 `--local` 模式下，机器人可以下载和发送最大 2000 MB 的文件（云端 Bot API 只有 20 MB）。
 
 ## 设置
