@@ -3,7 +3,7 @@
 # mercurius-telegram-bot-api
 
 Локальный [сервер Telegram Bot API](https://github.com/tdlib/telegram-bot-api), собранный из официальных исходников на
-закреплённом коммите, без сторонних образов. Сервис [Меркурия](https://github.com/opencck/mercurius), работает и сам по
+закреплённом коммите, без сторонних образов. Сервис [Меркуриуса (Меркурия)](https://github.com/opencck/mercurius), работает и сам по
 себе. В режиме `--local` бот скачивает и отправляет файлы до 2000 МБ (облачный Bot API — до 20 МБ).
 
 ## Настройки
@@ -29,7 +29,7 @@ docker build -t mercurius-telegram-bot-api .
 docker run --rm -e TELEGRAM_API_ID=... -e TELEGRAM_API_HASH=... -v $PWD/data:/var/lib/telegram-bot-api -p 8081:8081 mercurius-telegram-bot-api
 ```
 
-В Меркурии сервис — в профиле compose `telegram-api`: добавьте его в `COMPOSE_PROFILES` и задайте
+В Меркуриусе сервис — в профиле compose `telegram-api`: добавьте его в `COMPOSE_PROFILES` и задайте
 `TELEGRAM_API_URL=http://telegram-api:8081` в `.env`. Бот, работавший с облачным Bot API, перед переходом один раз
 выходит из него (`logOut`).
 

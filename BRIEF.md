@@ -1,6 +1,6 @@
 # BRIEF — mercurius-telegram-bot-api
 
-Локальный сервер Telegram Bot API для бота Меркурия. Образ собирается из официальных исходников `tdlib/telegram-bot-api`
+Локальный сервер Telegram Bot API для бота Меркуриуса. Образ собирается из официальных исходников `tdlib/telegram-bot-api`
 на закреплённом коммите, без сторонних образов. В режиме `--local` бот скачивает и отправляет файлы до 2000 МБ, тогда
 как облачный Bot API отдаёт боту файлы до 20 МБ. Сервис необязателен: по умолчанию бот работает с облаком.
 
@@ -32,7 +32,7 @@
 | `probe.sh` | проверка работы: с `TELEGRAM_BOT_TOKEN` — `getMe` за `PROBE_TIMEOUT` (10 с), затем `getWebhookInfo`, печатает число обновлений в очереди и дату последней ошибки вебхука; без токена — любой HTTP-ответ корня; токен и ответы не печатает |
 | `entrypoint.sh` | проверяет `TELEGRAM_API_ID` и `TELEGRAM_API_HASH`, запускает сервер с `--local --dir=/var/lib/telegram-bot-api --temp-dir=/tmp/telegram-bot-api --http-port=8081`, добавляет `--proxy` для `http://` и `https://`, держит сторожа |
 | `:8081` | HTTP Bot API (`/bot<token>/<метод>`), как у облака |
-| `/var/lib/telegram-bot-api` | файлы ботов; в Меркурии — `storage/telegram-api` |
+| `/var/lib/telegram-bot-api` | файлы ботов; в Меркуриусе — `storage/telegram-api` |
 
 Аргументы сборки: `TELEGRAM_BOT_API_COMMIT` (по умолчанию `7232881b…`, Bot API 10.4) и `BUILD_JOBS` (по умолчанию 1).
 
@@ -77,7 +77,7 @@
   сборка tdlib долгая и требует много памяти. Изменения только в `*.md` CI не запускают.
 - Тестов в репозитории нет; образ собирается командой `docker compose` основного репозитория с профилем `telegram-api`.
 
-## Связь с Меркурием
+## Связь с Меркуриусом
 
 - Профиль compose — `telegram-api`: добавить в `COMPOSE_PROFILES`.
 - `.env`: `TELEGRAM_API_URL=http://telegram-api:8081` (пусто — облачный Bot API), `TELEGRAM_API_ID`,
